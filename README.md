@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey, I'm Cypher 👋
 
-<!--
-**Cypherm/Cypherm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder who ships AI into the real world.
 
-Here are some ideas to get you started:
+### What I've built
+- 🦞 **OpenClaw Contributor** — 2 PRs merged into the main repo (329K ⭐)
+- 🎙️ **AI Real-Time Translation System** — Solo-built, deployed at enterprise events (Foxconn/HHTD, JLPGA)
+- 📊 **VTA CLI** — Internal analytics platform, AI-native from day one
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I believe
+- One person + AI can outship a team of ten
+- The best products eliminate the need for themselves
+- Ship at 60%, iterate from real feedback
+
+### Currently
+- Contributing to OpenClaw ecosystem
+- Building AI tools for enterprise communication
+- Exploring AI agent architectures
