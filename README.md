@@ -1,18 +1,13 @@
 ## Hey, I'm Cypher 👋
 
-Builder who ships AI into the real world.
+### Open Source
 
-### What I've built
-- 🦞 **OpenClaw Contributor** — 2 PRs merged into the main repo (329K ⭐)
-- 🎙️ **AI Real-Time Translation System** — Solo-built, deployed at enterprise events (Foxconn/HHTD, JLPGA)
-- 📊 **VTA CLI** — Internal analytics platform, AI-native from day one
+[OpenClaw](https://github.com/openclaw/openclaw) contributor (329K ⭐) — 3 PRs merged:
+- [Telegram custom API endpoints](https://github.com/openclaw/openclaw/pull/48842) for restricted networks
+- [Anthropic OAuth service_tier injection](https://github.com/openclaw/openclaw/pull/55922)
+- [Context compaction status reactions](https://github.com/openclaw/openclaw/pull/35474)
 
-### What I believe
-- One person + AI can outship a team of ten
-- The best products eliminate the need for themselves
-- Ship at 60%, iterate from real feedback
+### Shipped
 
-### Currently
-- Contributing to OpenClaw ecosystem
-- Building AI tools for enterprise communication
-- Exploring AI agent architectures
+- **AI Real-Time Translation** — solo-built system deployed at [HHTD25](https://hhtd.honhai.com/zh-tw) (Foxconn Tech Day, 10,000+ attendees) and JLPGA private events
+- **VTA (VoiceTube Analytics)** — internal analytics platform replacing Amplitude, live since Feb 2025. CLI interface enables AI agents to query company-wide data directly
